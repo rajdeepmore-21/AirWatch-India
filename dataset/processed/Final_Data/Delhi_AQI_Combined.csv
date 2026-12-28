@@ -1,0 +1,1043 @@
+date,aqi,category,dominant_pollutant,city
+2024-01-01,346,Very Poor,,Delhi
+2024-01-02,340,Very Poor,,Delhi
+2024-01-03,341,Very Poor,,Delhi
+2024-01-04,377,Very Poor,,Delhi
+2024-01-05,333,Very Poor,,Delhi
+2024-01-06,319,Very Poor,,Delhi
+2024-01-07,333,Very Poor,,Delhi
+2024-01-08,345,Very Poor,,Delhi
+2024-01-09,343,Very Poor,,Delhi
+2024-01-10,273,Poor,,Delhi
+2024-01-11,348,Very Poor,,Delhi
+2024-01-12,340,Very Poor,,Delhi
+2024-01-13,398,Very Poor,,Delhi
+2024-01-14,447,Severe,,Delhi
+2024-01-15,359,Very Poor,,Delhi
+2024-01-16,371,Very Poor,,Delhi
+2024-01-17,368,Very Poor,,Delhi
+2024-01-18,318,Very Poor,,Delhi
+2024-01-19,348,Very Poor,,Delhi
+2024-01-20,329,Very Poor,,Delhi
+2024-01-21,349,Very Poor,,Delhi
+2024-01-22,333,Very Poor,,Delhi
+2024-01-23,368,Very Poor,,Delhi
+2024-01-24,409,Severe,,Delhi
+2024-01-25,332,Very Poor,,Delhi
+2024-01-26,408,Severe,,Delhi
+2024-01-27,356,Very Poor,,Delhi
+2024-01-28,365,Very Poor,,Delhi
+2024-01-29,356,Very Poor,,Delhi
+2024-01-30,357,Very Poor,,Delhi
+2024-01-31,391,Very Poor,,Delhi
+2024-02-01,176,Moderate,,Delhi
+2024-02-02,215,Poor,,Delhi
+2024-02-03,199,Moderate,,Delhi
+2024-02-04,274,Poor,,Delhi
+2024-02-05,177,Moderate,,Delhi
+2024-02-06,140,Moderate,,Delhi
+2024-02-07,174,Moderate,,Delhi
+2024-02-08,161,Moderate,,Delhi
+2024-02-09,146,Moderate,,Delhi
+2024-02-10,295,Poor,,Delhi
+2024-02-11,313,Very Poor,,Delhi
+2024-02-12,300,Poor,,Delhi
+2024-02-13,341,Very Poor,,Delhi
+2024-02-14,340,Very Poor,,Delhi
+2024-02-15,278,Poor,,Delhi
+2024-02-16,268,Poor,,Delhi
+2024-02-17,245,Poor,,Delhi
+2024-02-18,270,Poor,,Delhi
+2024-02-19,231,Poor,,Delhi
+2024-02-20,226,Poor,,Delhi
+2024-02-21,243,Poor,,Delhi
+2024-02-22,150,Moderate,,Delhi
+2024-02-23,143,Moderate,,Delhi
+2024-02-24,193,Moderate,,Delhi
+2024-02-25,193,Moderate,,Delhi
+2024-02-26,172,Moderate,,Delhi
+2024-02-27,159,Moderate,,Delhi
+2024-02-28,141,Moderate,,Delhi
+2024-02-29,147,Moderate,,Delhi
+2024-03-01,208,Poor,,Delhi
+2024-03-02,117,Moderate,,Delhi
+2024-03-03,126,Moderate,,Delhi
+2024-03-04,141,Moderate,,Delhi
+2024-03-05,125,Moderate,,Delhi
+2024-03-06,138,Moderate,,Delhi
+2024-03-07,181,Moderate,,Delhi
+2024-03-08,157,Moderate,,Delhi
+2024-03-09,145,Moderate,,Delhi
+2024-03-10,182,Moderate,,Delhi
+2024-03-11,201,Poor,,Delhi
+2024-03-12,190,Moderate,,Delhi
+2024-03-13,165,Moderate,,Delhi
+2024-03-14,195,Moderate,,Delhi
+2024-03-15,128,Moderate,,Delhi
+2024-03-16,168,Moderate,,Delhi
+2024-03-17,193,Moderate,,Delhi
+2024-03-18,199,Moderate,,Delhi
+2024-03-19,222,Poor,,Delhi
+2024-03-20,230,Poor,,Delhi
+2024-03-21,171,Moderate,,Delhi
+2024-03-22,166,Moderate,,Delhi
+2024-03-23,232,Poor,,Delhi
+2024-03-24,195,Moderate,,Delhi
+2024-03-25,197,Moderate,,Delhi
+2024-03-26,134,Moderate,,Delhi
+2024-03-27,178,Moderate,,Delhi
+2024-03-28,160,Moderate,,Delhi
+2024-03-29,176,Moderate,,Delhi
+2024-03-30,190,Moderate,,Delhi
+2024-03-31,243,Poor,,Delhi
+2024-04-01,133,Moderate,,Delhi
+2024-04-02,144,Moderate,,Delhi
+2024-04-03,167,Moderate,,Delhi
+2024-04-04,173,Moderate,,Delhi
+2024-04-05,174,Moderate,,Delhi
+2024-04-06,168,Moderate,,Delhi
+2024-04-07,179,Moderate,,Delhi
+2024-04-08,191,Moderate,,Delhi
+2024-04-09,203,Poor,,Delhi
+2024-04-10,222,Poor,,Delhi
+2024-04-11,240,Poor,,Delhi
+2024-04-12,232,Poor,,Delhi
+2024-04-13,198,Moderate,,Delhi
+2024-04-14,141,Moderate,,Delhi
+2024-04-15,205,Poor,,Delhi
+2024-04-16,228,Poor,,Delhi
+2024-04-17,147,Moderate,,Delhi
+2024-04-18,164,Moderate,,Delhi
+2024-04-19,186,Moderate,,Delhi
+2024-04-20,219,Poor,,Delhi
+2024-04-21,139,Moderate,,Delhi
+2024-04-22,129,Moderate,,Delhi
+2024-04-23,190,Moderate,,Delhi
+2024-04-24,178,Moderate,,Delhi
+2024-04-25,200,Moderate,,Delhi
+2024-04-26,197,Moderate,,Delhi
+2024-04-27,165,Moderate,,Delhi
+2024-04-28,176,Moderate,,Delhi
+2024-04-29,225,Poor,,Delhi
+2024-04-30,189,Moderate,,Delhi
+2024-05-01,200,Moderate,,Delhi
+2024-05-02,197,Moderate,,Delhi
+2024-05-03,264,Poor,,Delhi
+2024-05-04,282,Poor,,Delhi
+2024-05-05,292,Poor,,Delhi
+2024-05-06,248,Poor,,Delhi
+2024-05-07,303,Very Poor,,Delhi
+2024-05-08,225,Poor,,Delhi
+2024-05-09,179,Moderate,,Delhi
+2024-05-10,180,Moderate,,Delhi
+2024-05-11,242,Poor,,Delhi
+2024-05-12,184,Moderate,,Delhi
+2024-05-13,228,Poor,,Delhi
+2024-05-14,235,Poor,,Delhi
+2024-05-15,244,Poor,,Delhi
+2024-05-16,236,Poor,,Delhi
+2024-05-17,233,Poor,,Delhi
+2024-05-18,262,Poor,,Delhi
+2024-05-19,245,Poor,,Delhi
+2024-05-20,228,Poor,,Delhi
+2024-05-21,240,Poor,,Delhi
+2024-05-22,193,Moderate,,Delhi
+2024-05-23,156,Moderate,,Delhi
+2024-05-24,157,Moderate,,Delhi
+2024-05-25,168,Moderate,,Delhi
+2024-05-26,191,Moderate,,Delhi
+2024-05-27,225,Poor,,Delhi
+2024-05-28,246,Poor,,Delhi
+2024-05-29,240,Poor,,Delhi
+2024-05-30,230,Poor,,Delhi
+2024-05-31,192,Moderate,,Delhi
+2024-06-01,245,Poor,,Delhi
+2024-06-02,173,Moderate,,Delhi
+2024-06-03,155,Moderate,,Delhi
+2024-06-04,211,Poor,,Delhi
+2024-06-05,251,Poor,,Delhi
+2024-06-06,183,Moderate,,Delhi
+2024-06-07,231,Poor,,Delhi
+2024-06-08,237,Poor,,Delhi
+2024-06-09,182,Moderate,,Delhi
+2024-06-10,172,Moderate,,Delhi
+2024-06-11,223,Poor,,Delhi
+2024-06-12,213,Poor,,Delhi
+2024-06-13,195,Moderate,,Delhi
+2024-06-14,189,Moderate,,Delhi
+2024-06-15,186,Moderate,,Delhi
+2024-06-16,197,Moderate,,Delhi
+2024-06-17,169,Moderate,,Delhi
+2024-06-18,196,Moderate,,Delhi
+2024-06-19,306,Very Poor,,Delhi
+2024-06-20,179,Moderate,,Delhi
+2024-06-21,175,Moderate,,Delhi
+2024-06-22,186,Moderate,,Delhi
+2024-06-23,145,Moderate,,Delhi
+2024-06-24,138,Moderate,,Delhi
+2024-06-25,134,Moderate,,Delhi
+2024-06-26,132,Moderate,,Delhi
+2024-06-27,74,Satisfactory,,Delhi
+2024-06-28,64,Satisfactory,,Delhi
+2024-06-29,118,Moderate,,Delhi
+2024-06-30,115,Moderate,,Delhi
+2024-07-01,105,Moderate,,Delhi
+2024-07-02,118,Moderate,,Delhi
+2024-07-03,108,Moderate,,Delhi
+2024-07-04,61,Satisfactory,,Delhi
+2024-07-05,77,Satisfactory,,Delhi
+2024-07-06,65,Satisfactory,,Delhi
+2024-07-07,56,Satisfactory,,Delhi
+2024-07-08,56,Satisfactory,,Delhi
+2024-07-09,84,Satisfactory,,Delhi
+2024-07-10,138,Moderate,,Delhi
+2024-07-11,113,Moderate,,Delhi
+2024-07-12,107,Moderate,,Delhi
+2024-07-13,102,Moderate,,Delhi
+2024-07-14,107,Moderate,,Delhi
+2024-07-15,109,Moderate,,Delhi
+2024-07-16,100,Satisfactory,,Delhi
+2024-07-17,90,Satisfactory,,Delhi
+2024-07-18,95,Satisfactory,,Delhi
+2024-07-19,124,Moderate,,Delhi
+2024-07-20,109,Moderate,,Delhi
+2024-07-21,103,Moderate,,Delhi
+2024-07-22,85,Satisfactory,,Delhi
+2024-07-23,93,Satisfactory,,Delhi
+2024-07-24,97,Satisfactory,,Delhi
+2024-07-25,109,Moderate,,Delhi
+2024-07-26,84,Satisfactory,,Delhi
+2024-07-27,131,Moderate,,Delhi
+2024-07-28,83,Satisfactory,,Delhi
+2024-07-29,76,Satisfactory,,Delhi
+2024-07-30,97,Satisfactory,,Delhi
+2024-07-31,96,Satisfactory,,Delhi
+2024-08-01,64,Satisfactory,,Delhi
+2024-08-02,76,Satisfactory,,Delhi
+2024-08-03,68,Satisfactory,,Delhi
+2024-08-04,64,Satisfactory,,Delhi
+2024-08-05,59,Satisfactory,,Delhi
+2024-08-06,61,Satisfactory,,Delhi
+2024-08-07,61,Satisfactory,,Delhi
+2024-08-08,54,Satisfactory,,Delhi
+2024-08-09,61,Satisfactory,,Delhi
+2024-08-10,71,Satisfactory,,Delhi
+2024-08-11,69,Satisfactory,,Delhi
+2024-08-12,56,Satisfactory,,Delhi
+2024-08-13,63,Satisfactory,,Delhi
+2024-08-14,79,Satisfactory,,Delhi
+2024-08-15,72,Satisfactory,,Delhi
+2024-08-16,63,Satisfactory,,Delhi
+2024-08-17,74,Satisfactory,,Delhi
+2024-08-18,83,Satisfactory,,Delhi
+2024-08-19,84,Satisfactory,,Delhi
+2024-08-20,66,Satisfactory,,Delhi
+2024-08-21,87,Satisfactory,,Delhi
+2024-08-22,85,Satisfactory,,Delhi
+2024-08-23,77,Satisfactory,,Delhi
+2024-08-24,105,Moderate,,Delhi
+2024-08-25,77,Satisfactory,,Delhi
+2024-08-26,72,Satisfactory,,Delhi
+2024-08-27,64,Satisfactory,,Delhi
+2024-08-28,70,Satisfactory,,Delhi
+2024-08-29,58,Satisfactory,,Delhi
+2024-08-30,102,Moderate,,Delhi
+2024-08-31,92,Satisfactory,,Delhi
+2024-09-01,101,Moderate,,Delhi
+2024-09-02,87,Satisfactory,,Delhi
+2024-09-03,89,Satisfactory,,Delhi
+2024-09-04,69,Satisfactory,,Delhi
+2024-09-05,83,Satisfactory,,Delhi
+2024-09-06,95,Satisfactory,,Delhi
+2024-09-07,71,Satisfactory,,Delhi
+2024-09-08,91,Satisfactory,,Delhi
+2024-09-09,114,Moderate,,Delhi
+2024-09-10,106,Moderate,,Delhi
+2024-09-11,71,Satisfactory,,Delhi
+2024-09-12,64,Satisfactory,,Delhi
+2024-09-13,52,Satisfactory,,Delhi
+2024-09-14,62,Satisfactory,,Delhi
+2024-09-15,107,Moderate,,Delhi
+2024-09-16,139,Moderate,,Delhi
+2024-09-17,172,Moderate,,Delhi
+2024-09-18,115,Moderate,,Delhi
+2024-09-19,56,Satisfactory,,Delhi
+2024-09-20,98,Satisfactory,,Delhi
+2024-09-21,116,Moderate,,Delhi
+2024-09-22,162,Moderate,,Delhi
+2024-09-23,165,Moderate,,Delhi
+2024-09-24,195,Moderate,,Delhi
+2024-09-25,233,Poor,,Delhi
+2024-09-26,94,Satisfactory,,Delhi
+2024-09-27,80,Satisfactory,,Delhi
+2024-09-28,66,Satisfactory,,Delhi
+2024-09-29,74,Satisfactory,,Delhi
+2024-09-30,126,Moderate,,Delhi
+2024-10-01,149,Moderate,,Delhi
+2024-10-02,173,Moderate,,Delhi
+2024-10-03,162,Moderate,,Delhi
+2024-10-04,184,Moderate,,Delhi
+2024-10-05,145,Moderate,,Delhi
+2024-10-06,143,Moderate,,Delhi
+2024-10-07,126,Moderate,,Delhi
+2024-10-08,167,Moderate,,Delhi
+2024-10-09,164,Moderate,,Delhi
+2024-10-10,132,Moderate,,Delhi
+2024-10-11,141,Moderate,,Delhi
+2024-10-12,155,Moderate,,Delhi
+2024-10-13,224,Poor,,Delhi
+2024-10-14,234,Poor,,Delhi
+2024-10-15,198,Moderate,,Delhi
+2024-10-16,230,Poor,,Delhi
+2024-10-17,285,Poor,,Delhi
+2024-10-18,292,Poor,,Delhi
+2024-10-19,278,Poor,,Delhi
+2024-10-20,277,Poor,,Delhi
+2024-10-21,310,Very Poor,,Delhi
+2024-10-22,327,Very Poor,,Delhi
+2024-10-23,364,Very Poor,,Delhi
+2024-10-24,306,Very Poor,,Delhi
+2024-10-25,270,Poor,,Delhi
+2024-10-26,255,Poor,,Delhi
+2024-10-27,356,Very Poor,,Delhi
+2024-10-28,304,Very Poor,,Delhi
+2024-10-29,268,Poor,,Delhi
+2024-10-30,307,Very Poor,,Delhi
+2024-10-31,328,Very Poor,,Delhi
+2024-11-01,339,Very Poor,,Delhi
+2024-11-02,318,Very Poor,,Delhi
+2024-11-03,381,Very Poor,,Delhi
+2024-11-04,380,Very Poor,,Delhi
+2024-11-05,372,Very Poor,,Delhi
+2024-11-06,351,Very Poor,,Delhi
+2024-11-07,377,Very Poor,,Delhi
+2024-11-08,379,Very Poor,,Delhi
+2024-11-09,350,Very Poor,,Delhi
+2024-11-10,334,Very Poor,,Delhi
+2024-11-11,352,Very Poor,,Delhi
+2024-11-12,334,Very Poor,,Delhi
+2024-11-13,418,Severe,,Delhi
+2024-11-14,424,Severe,,Delhi
+2024-11-15,396,Very Poor,,Delhi
+2024-11-16,417,Severe,,Delhi
+2024-11-17,441,Severe,,Delhi
+2024-11-18,494,Severe,,Delhi
+2024-11-19,460,Severe,,Delhi
+2024-11-20,419,Severe,,Delhi
+2024-11-21,371,Very Poor,,Delhi
+2024-11-22,393,Very Poor,,Delhi
+2024-11-23,412,Severe,,Delhi
+2024-11-24,318,Very Poor,,Delhi
+2024-11-25,349,Very Poor,,Delhi
+2024-11-26,343,Very Poor,,Delhi
+2024-11-27,303,Very Poor,,Delhi
+2024-11-28,325,Very Poor,,Delhi
+2024-11-29,331,Very Poor,,Delhi
+2024-11-30,346,Very Poor,,Delhi
+2024-12-01,285,Poor,,Delhi
+2024-12-02,280,Poor,,Delhi
+2024-12-03,268,Poor,,Delhi
+2024-12-04,178,Moderate,,Delhi
+2024-12-05,165,Moderate,,Delhi
+2024-12-06,197,Moderate,,Delhi
+2024-12-07,233,Poor,,Delhi
+2024-12-08,302,Very Poor,,Delhi
+2024-12-09,186,Moderate,,Delhi
+2024-12-10,234,Poor,,Delhi
+2024-12-11,199,Moderate,,Delhi
+2024-12-12,288,Poor,,Delhi
+2024-12-13,262,Poor,,Delhi
+2024-12-14,193,Moderate,,Delhi
+2024-12-15,294,Poor,,Delhi
+2024-12-16,379,Very Poor,,Delhi
+2024-12-17,433,Severe,,Delhi
+2024-12-18,445,Severe,,Delhi
+2024-12-19,451,Severe,,Delhi
+2024-12-20,429,Severe,,Delhi
+2024-12-21,370,Very Poor,,Delhi
+2024-12-22,409,Severe,,Delhi
+2024-12-23,406,Severe,,Delhi
+2024-12-24,369,Very Poor,,Delhi
+2024-12-25,336,Very Poor,,Delhi
+2024-12-26,345,Very Poor,,Delhi
+2024-12-27,353,Very Poor,,Delhi
+2024-12-28,139,Moderate,,Delhi
+2024-12-29,225,Poor,,Delhi
+2024-12-30,173,Moderate,,Delhi
+2024-12-31,283,Poor,,Delhi
+2025-01-01,329,Very Poor,,Delhi
+2025-01-02,318,Very Poor,,Delhi
+2025-01-03,371,Very Poor,,Delhi
+2025-01-04,378,Very Poor,,Delhi
+2025-01-05,339,Very Poor,,Delhi
+2025-01-06,335,Very Poor,,Delhi
+2025-01-07,296,Poor,,Delhi
+2025-01-08,297,Poor,,Delhi
+2025-01-09,357,Very Poor,,Delhi
+2025-01-10,397,Very Poor,,Delhi
+2025-01-11,327,Very Poor,,Delhi
+2025-01-12,278,Poor,,Delhi
+2025-01-13,248,Poor,,Delhi
+2025-01-14,275,Poor,,Delhi
+2025-01-15,386,Very Poor,,Delhi
+2025-01-16,302,Very Poor,,Delhi
+2025-01-17,289,Poor,,Delhi
+2025-01-18,255,Poor,,Delhi
+2025-01-19,368,Very Poor,,Delhi
+2025-01-20,314,Very Poor,,Delhi
+2025-01-21,289,Poor,,Delhi
+2025-01-22,260,Poor,,Delhi
+2025-01-23,257,Poor,,Delhi
+2025-01-24,199,Moderate,,Delhi
+2025-01-25,174,Moderate,,Delhi
+2025-01-26,216,Poor,,Delhi
+2025-01-27,268,Poor,,Delhi
+2025-01-28,276,Poor,,Delhi
+2025-01-29,365,Very Poor,,Delhi
+2025-01-30,363,Very Poor,,Delhi
+2025-01-31,351,Very Poor,,Delhi
+2025-02-01,355,Very Poor,,Delhi
+2025-02-02,326,Very Poor,,Delhi
+2025-02-03,286,Poor,,Delhi
+2025-02-04,264,Poor,,Delhi
+2025-02-05,284,Poor,,Delhi
+2025-02-06,210,Poor,,Delhi
+2025-02-07,156,Moderate,,Delhi
+2025-02-08,152,Moderate,,Delhi
+2025-02-09,227,Poor,,Delhi
+2025-02-10,271,Poor,,Delhi
+2025-02-11,293,Poor,,Delhi
+2025-02-12,212,Poor,,Delhi
+2025-02-13,134,Moderate,,Delhi
+2025-02-14,131,Moderate,,Delhi
+2025-02-15,191,Moderate,,Delhi
+2025-02-16,294,Poor,,Delhi
+2025-02-17,231,Poor,,Delhi
+2025-02-18,209,Poor,,Delhi
+2025-02-19,180,Moderate,,Delhi
+2025-02-20,160,Moderate,,Delhi
+2025-02-21,158,Moderate,,Delhi
+2025-02-22,155,Moderate,,Delhi
+2025-02-23,144,Moderate,,Delhi
+2025-02-24,186,Moderate,,Delhi
+2025-02-25,208,Poor,,Delhi
+2025-02-26,247,Poor,,Delhi
+2025-02-27,215,Poor,,Delhi
+2025-02-28,121,Moderate,,Delhi
+2025-03-01,126,Moderate,,Delhi
+2025-03-02,125,Moderate,,Delhi
+2025-03-03,156,Moderate,,Delhi
+2025-03-04,148,Moderate,,Delhi
+2025-03-05,119,Moderate,,Delhi
+2025-03-06,124,Moderate,,Delhi
+2025-03-07,202,Poor,,Delhi
+2025-03-08,158,Moderate,,Delhi
+2025-03-09,209,Poor,,Delhi
+2025-03-10,197,Moderate,,Delhi
+2025-03-11,262,Poor,,Delhi
+2025-03-12,228,Poor,,Delhi
+2025-03-13,179,Moderate,,Delhi
+2025-03-14,198,Moderate,,Delhi
+2025-03-15,85,Satisfactory,,Delhi
+2025-03-16,99,Satisfactory,,Delhi
+2025-03-17,108,Moderate,,Delhi
+2025-03-18,145,Moderate,,Delhi
+2025-03-19,160,Moderate,,Delhi
+2025-03-20,156,Moderate,,Delhi
+2025-03-21,144,Moderate,,Delhi
+2025-03-22,161,Moderate,,Delhi
+2025-03-23,194,Moderate,,Delhi
+2025-03-24,206,Poor,,Delhi
+2025-03-25,234,Poor,,Delhi
+2025-03-26,231,Poor,,Delhi
+2025-03-27,259,Poor,,Delhi
+2025-03-28,205,Poor,,Delhi
+2025-03-29,153,Moderate,,Delhi
+2025-03-30,138,Moderate,,Delhi
+2025-03-31,160,Moderate,,Delhi
+2025-04-01,144,Moderate,,Delhi
+2025-04-02,217,Poor,,Delhi
+2025-04-03,217,Poor,,Delhi
+2025-04-04,219,Poor,,Delhi
+2025-04-05,163,Moderate,,Delhi
+2025-04-06,209,Poor,,Delhi
+2025-04-07,261,Poor,,Delhi
+2025-04-08,243,Poor,,Delhi
+2025-04-09,246,Poor,,Delhi
+2025-04-10,256,Poor,,Delhi
+2025-04-11,164,Moderate,,Delhi
+2025-04-12,166,Moderate,,Delhi
+2025-04-13,178,Moderate,,Delhi
+2025-04-14,194,Moderate,,Delhi
+2025-04-15,180,Moderate,,Delhi
+2025-04-16,220,Poor,,Delhi
+2025-04-17,204,Poor,,Delhi
+2025-04-18,219,Poor,,Delhi
+2025-04-19,165,Moderate,,Delhi
+2025-04-20,140,Moderate,,Delhi
+2025-04-21,205,Poor,,Delhi
+2025-04-22,227,Poor,,Delhi
+2025-04-23,224,Poor,,Delhi
+2025-04-24,227,Poor,,Delhi
+2025-04-25,258,Poor,,Delhi
+2025-04-26,247,Poor,,Delhi
+2025-04-27,246,Poor,,Delhi
+2025-04-28,266,Poor,,Delhi
+2025-04-29,209,Poor,,Delhi
+2025-04-30,198,Moderate,,Delhi
+2025-05-01,184,Moderate,,Delhi
+2025-05-02,145,Moderate,,Delhi
+2025-05-03,180,Moderate,,Delhi
+2025-05-04,232,Poor,,Delhi
+2025-05-05,119,Moderate,,Delhi
+2025-05-06,141,Moderate,,Delhi
+2025-05-07,153,Moderate,,Delhi
+2025-05-08,169,Moderate,,Delhi
+2025-05-09,151,Moderate,,Delhi
+2025-05-10,189,Moderate,,Delhi
+2025-05-11,158,Moderate,,Delhi
+2025-05-12,162,Moderate,,Delhi
+2025-05-13,141,Moderate,,Delhi
+2025-05-14,135,Moderate,,Delhi
+2025-05-15,292,Poor,,Delhi
+2025-05-16,278,Poor,,Delhi
+2025-05-17,168,Moderate,,Delhi
+2025-05-18,179,Moderate,,Delhi
+2025-05-19,201,Poor,,Delhi
+2025-05-20,204,Poor,,Delhi
+2025-05-21,213,Poor,,Delhi
+2025-05-22,119,Moderate,,Delhi
+2025-05-23,129,Moderate,,Delhi
+2025-05-24,141,Moderate,,Delhi
+2025-05-25,105,Moderate,,Delhi
+2025-05-26,105,Moderate,,Delhi
+2025-05-27,133,Moderate,,Delhi
+2025-05-28,151,Moderate,,Delhi
+2025-05-29,171,Moderate,,Delhi
+2025-05-30,167,Moderate,,Delhi
+2025-05-31,241,Poor,,Delhi
+2025-06-01,197,Moderate,,Delhi
+2025-06-02,158,Moderate,,Delhi
+2025-06-03,143,Moderate,,Delhi
+2025-06-04,187,Moderate,,Delhi
+2025-06-05,203,Poor,,Delhi
+2025-06-06,161,Moderate,,Delhi
+2025-06-07,209,Poor,,Delhi
+2025-06-08,198,Moderate,,Delhi
+2025-06-09,235,Poor,,Delhi
+2025-06-10,215,Poor,,Delhi
+2025-06-11,245,Poor,,Delhi
+2025-06-12,195,Moderate,,Delhi
+2025-06-13,187,Moderate,,Delhi
+2025-06-14,156,Moderate,,Delhi
+2025-06-15,140,Moderate,,Delhi
+2025-06-16,111,Moderate,,Delhi
+2025-06-17,104,Moderate,,Delhi
+2025-06-18,81,Satisfactory,,Delhi
+2025-06-19,89,Satisfactory,,Delhi
+2025-06-20,75,Satisfactory,,Delhi
+2025-06-21,85,Satisfactory,,Delhi
+2025-06-22,92,Satisfactory,,Delhi
+2025-06-23,112,Moderate,,Delhi
+2025-06-24,95,Satisfactory,,Delhi
+2025-06-25,132,Moderate,,Delhi
+2025-06-26,95,Satisfactory,,Delhi
+2025-06-27,76,Satisfactory,,Delhi
+2025-06-28,97,Satisfactory,,Delhi
+2025-06-29,83,Satisfactory,,Delhi
+2025-06-30,65,Satisfactory,,Delhi
+2025-07-01,83,Satisfactory,,Delhi
+2025-07-02,83,Satisfactory,,Delhi
+2025-07-03,72,Satisfactory,,Delhi
+2025-07-04,78,Satisfactory,,Delhi
+2025-07-05,89,Satisfactory,,Delhi
+2025-07-06,75,Satisfactory,,Delhi
+2025-07-07,85,Satisfactory,,Delhi
+2025-07-08,98,Satisfactory,,Delhi
+2025-07-09,81,Satisfactory,,Delhi
+2025-07-10,59,Satisfactory,,Delhi
+2025-07-11,79,Satisfactory,,Delhi
+2025-07-12,105,Moderate,,Delhi
+2025-07-13,79,Satisfactory,,Delhi
+2025-07-14,59,Satisfactory,,Delhi
+2025-07-15,51,Satisfactory,,Delhi
+2025-07-16,67,Satisfactory,,Delhi
+2025-07-17,70,Satisfactory,,Delhi
+2025-07-18,60,Satisfactory,,Delhi
+2025-07-19,54,Satisfactory,,Delhi
+2025-07-20,75,Satisfactory,,Delhi
+2025-07-21,93,Satisfactory,,Delhi
+2025-07-22,88,Satisfactory,,Delhi
+2025-07-23,67,Satisfactory,,Delhi
+2025-07-24,91,Satisfactory,,Delhi
+2025-07-25,136,Moderate,,Delhi
+2025-07-26,84,Satisfactory,,Delhi
+2025-07-27,85,Satisfactory,,Delhi
+2025-07-28,86,Satisfactory,,Delhi
+2025-07-29,72,Satisfactory,,Delhi
+2025-07-30,66,Satisfactory,,Delhi
+2025-07-31,59,Satisfactory,,Delhi
+2025-08-01,61,Satisfactory,,Delhi
+2025-08-02,79,Satisfactory,,Delhi
+2025-08-03,79,Satisfactory,,Delhi
+2025-08-04,116,Moderate,,Delhi
+2025-08-05,97,Satisfactory,,Delhi
+2025-08-06,91,Satisfactory,,Delhi
+2025-08-07,114,Moderate,,Delhi
+2025-08-08,116,Moderate,,Delhi
+2025-08-09,81,Satisfactory,,Delhi
+2025-08-10,76,Satisfactory,,Delhi
+2025-08-11,106,Moderate,,Delhi
+2025-08-12,94,Satisfactory,,Delhi
+2025-08-13,120,Moderate,,Delhi
+2025-08-14,90,Satisfactory,,Delhi
+2025-08-15,77,Satisfactory,,Delhi
+2025-08-16,118,Moderate,,Delhi
+2025-08-17,91,Satisfactory,,Delhi
+2025-08-18,76,Satisfactory,,Delhi
+2025-08-19,89,Satisfactory,,Delhi
+2025-08-20,79,Satisfactory,,Delhi
+2025-08-21,79,Satisfactory,,Delhi
+2025-08-22,102,Moderate,,Delhi
+2025-08-23,97,Satisfactory,,Delhi
+2025-08-24,63,Satisfactory,,Delhi
+2025-08-25,62,Satisfactory,,Delhi
+2025-08-26,55,Satisfactory,,Delhi
+2025-08-27,71,Satisfactory,,Delhi
+2025-08-28,120,Moderate,,Delhi
+2025-08-29,98,Satisfactory,,Delhi
+2025-08-30,72,Satisfactory,,Delhi
+2025-08-31,79,Satisfactory,,Delhi
+2025-09-01,60,Satisfactory,,Delhi
+2025-09-02,52,Satisfactory,,Delhi
+2025-09-03,57,Satisfactory,,Delhi
+2025-09-04,58,Satisfactory,,Delhi
+2025-09-05,67,Satisfactory,,Delhi
+2025-09-06,73,Satisfactory,,Delhi
+2025-09-07,82,Satisfactory,,Delhi
+2025-09-08,82,Satisfactory,,Delhi
+2025-09-09,105,Moderate,,Delhi
+2025-09-10,80,Satisfactory,,Delhi
+2025-09-11,94,Satisfactory,,Delhi
+2025-09-12,108,Moderate,,Delhi
+2025-09-13,109,Moderate,,Delhi
+2025-09-14,108,Moderate,,Delhi
+2025-09-15,112,Moderate,,Delhi
+2025-09-16,121,Moderate,,Delhi
+2025-09-17,114,Moderate,,Delhi
+2025-09-18,107,Moderate,,Delhi
+2025-09-19,143,Moderate,,Delhi
+2025-09-20,131,Moderate,,Delhi
+2025-09-21,127,Moderate,,Delhi
+2025-09-22,135,Moderate,,Delhi
+2025-09-23,126,Moderate,,Delhi
+2025-09-24,120,Moderate,,Delhi
+2025-09-25,120,Moderate,,Delhi
+2025-09-26,120,Moderate,,Delhi
+2025-09-27,169,Moderate,,Delhi
+2025-09-28,139,Moderate,,Delhi
+2025-09-29,120,Moderate,,Delhi
+2025-09-30,117,Moderate,,Delhi
+2025-10-01,130,Moderate,,Delhi
+2025-10-02,123,Moderate,,Delhi
+2025-10-03,88,Satisfactory,,Delhi
+2025-10-04,138,Moderate,,Delhi
+2025-10-05,159,Moderate,,Delhi
+2025-10-06,105,Moderate,,Delhi
+2025-10-07,73,Satisfactory,,Delhi
+2025-10-08,81,Satisfactory,,Delhi
+2025-10-09,100,Satisfactory,,Delhi
+2025-10-10,170,Moderate,,Delhi
+2025-10-11,199,Moderate,,Delhi
+2025-10-12,167,Moderate,,Delhi
+2025-10-13,189,Moderate,,Delhi
+2025-10-14,211,Poor,,Delhi
+2025-10-15,233,Poor,,Delhi
+2025-10-16,245,Poor,,Delhi
+2025-10-17,254,Poor,,Delhi
+2025-10-18,268,Poor,,Delhi
+2025-10-19,296,Poor,,Delhi
+2025-10-20,345,Very Poor,,Delhi
+2025-10-21,351,Very Poor,,Delhi
+2025-10-22,353,Very Poor,,Delhi
+2025-10-23,305,Very Poor,,Delhi
+2025-10-24,275,Poor,,Delhi
+2025-10-25,292,Poor,,Delhi
+2025-10-26,309,Very Poor,,Delhi
+2025-10-27,301,Very Poor,,Delhi
+2025-10-28,294,Poor,,Delhi
+2025-10-29,279,Poor,,Delhi
+2025-10-30,373,Very Poor,,Delhi
+2025-10-31,218,Poor,,Delhi
+2025-11-01,303,Very Poor,,Delhi
+2025-11-02,366,Very Poor,,Delhi
+2025-11-03,309,Very Poor,,Delhi
+2025-11-04,291,Poor,,Delhi
+2025-11-05,202,Poor,,Delhi
+2025-11-06,311,Very Poor,,Delhi
+2025-11-07,322,Very Poor,,Delhi
+2025-11-08,361,Very Poor,,Delhi
+2025-11-09,370,Very Poor,,Delhi
+2025-11-10,362,Very Poor,,Delhi
+2025-11-11,428,Severe,,Delhi
+2025-11-12,418,Severe,,Delhi
+2025-11-13,404,Severe,,Delhi
+2025-11-14,387,Very Poor,,Delhi
+2025-11-15,386,Very Poor,,Delhi
+2025-11-16,377,Very Poor,,Delhi
+2025-11-17,351,Very Poor,,Delhi
+2025-11-18,374,Very Poor,,Delhi
+2025-11-19,392,Very Poor,,Delhi
+2025-11-20,391,Very Poor,,Delhi
+2025-11-21,364,Very Poor,,Delhi
+2025-11-22,370,Very Poor,,Delhi
+2025-11-23,391,Very Poor,,Delhi
+2025-11-24,382,Very Poor,,Delhi
+2025-11-25,353,Very Poor,,Delhi
+2025-11-26,327,Very Poor,,Delhi
+2025-11-27,377,Very Poor,,Delhi
+2025-11-28,369,Very Poor,,Delhi
+2025-11-29,305,Very Poor,,Delhi
+2025-11-30,279,Poor,,Delhi
+2025-12-01,304,Very Poor,,Delhi
+2025-12-02,372,Very Poor,,Delhi
+2025-12-03,342,Very Poor,,Delhi
+2025-12-04,304,Very Poor,,Delhi
+2025-12-05,327,Very Poor,,Delhi
+2025-12-06,330,Very Poor,,Delhi
+2025-12-07,308,Very Poor,,Delhi
+2025-12-08,314,Very Poor,,Delhi
+2025-12-09,282,Poor,,Delhi
+2025-12-10,259,Poor,,Delhi
+2025-12-11,307,Very Poor,,Delhi
+2025-12-12,349,Very Poor,,Delhi
+2025-12-13,431,Severe,,Delhi
+2025-12-14,461,Severe,,Delhi
+2025-12-15,427,Severe,,Delhi
+2025-12-16,354,Very Poor,,Delhi
+2025-12-17,334,Very Poor,,Delhi
+2025-12-18,373,Very Poor,,Delhi
+2025-12-19,374,Very Poor,,Delhi
+2025-12-20,398,Very Poor,,Delhi
+2025-12-21,377,Very Poor,,Delhi
+2025-12-22,373,Very Poor,,Delhi
+2025-12-23,412,Severe,,Delhi
+2025-12-24,271,Poor,,Delhi
+2025-12-25,234,Poor,,Delhi
+2025-12-26,332,Very Poor,,Delhi
+2025-12-27,385,Very Poor,,Delhi
+2025-12-28,390,Very Poor,,Delhi
+2025-12-29,401,Severe,,Delhi
+2025-12-30,388,Very Poor,,Delhi
+2025-12-31,373,Very Poor,,Delhi
+2026-01-01,380,Very Poor,,Delhi
+2026-01-02,236,Poor,,Delhi
+2026-01-03,267,Poor,,Delhi
+2026-01-04,307,Very Poor,,Delhi
+2026-01-05,244,Poor,,Delhi
+2026-01-06,310,Very Poor,,Delhi
+2026-01-07,289,Poor,,Delhi
+2026-01-08,280,Poor,,Delhi
+2026-01-09,345,Very Poor,,Delhi
+2026-01-10,346,Very Poor,,Delhi
+2026-01-11,291,Poor,,Delhi
+2026-01-12,297,Poor,,Delhi
+2026-01-13,360,Very Poor,,Delhi
+2026-01-14,353,Very Poor,,Delhi
+2026-01-15,343,Very Poor,,Delhi
+2026-01-16,354,Very Poor,,Delhi
+2026-01-17,400,Very Poor,,Delhi
+2026-01-18,440,Severe,,Delhi
+2026-01-19,410,Severe,,Delhi
+2026-01-20,378,Very Poor,,Delhi
+2026-01-21,330,Very Poor,,Delhi
+2026-01-22,322,Very Poor,,Delhi
+2026-01-23,282,Poor,,Delhi
+2026-01-24,192,Moderate,,Delhi
+2026-01-25,153,Moderate,,Delhi
+2026-01-26,241,Poor,,Delhi
+2026-01-27,336,Very Poor,,Delhi
+2026-01-28,255,Poor,,Delhi
+2026-01-29,226,Poor,,Delhi
+2026-01-30,253,Poor,,Delhi
+2026-01-31,315,Very Poor,,Delhi
+2026-02-01,265,Poor,,Delhi
+2026-02-02,210,Poor,,Delhi
+2026-02-03,272,Poor,,Delhi
+2026-02-04,339,Very Poor,,Delhi
+2026-02-05,241,Poor,,Delhi
+2026-02-06,220,Poor,,Delhi
+2026-02-07,227,Poor,,Delhi
+2026-02-08,189,Moderate,,Delhi
+2026-02-09,249,Poor,,Delhi
+2026-02-10,271,Poor,,Delhi
+2026-02-11,305,Very Poor,,Delhi
+2026-02-12,164,Moderate,,Delhi
+2026-02-13,197,Moderate,,Delhi
+2026-02-14,230,Poor,,Delhi
+2026-02-15,216,Poor,,Delhi
+2026-02-16,261,Poor,,Delhi
+2026-02-17,249,Poor,,Delhi
+2026-02-18,214,Poor,,Delhi
+2026-02-19,208,Poor,,Delhi
+2026-02-20,210,Poor,,Delhi
+2026-02-21,213,Poor,,Delhi
+2026-02-22,229,Poor,,Delhi
+2026-02-23,228,Poor,,Delhi
+2026-02-24,239,Poor,,Delhi
+2026-02-25,228,Poor,,Delhi
+2026-02-26,200,Moderate,,Delhi
+2026-02-27,200,Moderate,,Delhi
+2026-02-28,248,Poor,,Delhi
+2026-03-01,191,Moderate,,Delhi
+2026-03-02,193,Moderate,,Delhi
+2026-03-03,216,Poor,,Delhi
+2026-03-04,161,Moderate,,Delhi
+2026-03-05,142,Moderate,,Delhi
+2026-03-06,172,Moderate,,Delhi
+2026-03-07,246,Poor,,Delhi
+2026-03-08,247,Poor,,Delhi
+2026-03-09,209,Poor,,Delhi
+2026-03-10,265,Poor,,Delhi
+2026-03-11,244,Poor,,Delhi
+2026-03-12,213,Poor,,Delhi
+2026-03-13,189,Moderate,,Delhi
+2026-03-14,153,Moderate,,Delhi
+2026-03-15,175,Moderate,,Delhi
+2026-03-16,119,Moderate,,Delhi
+2026-03-17,189,Moderate,,Delhi
+2026-03-18,232,Poor,,Delhi
+2026-03-19,137,Moderate,,Delhi
+2026-03-20,93,Satisfactory,,Delhi
+2026-03-21,119,Moderate,,Delhi
+2026-03-22,153,Moderate,,Delhi
+2026-03-23,132,Moderate,,Delhi
+2026-03-24,192,Moderate,,Delhi
+2026-03-25,183,Moderate,,Delhi
+2026-03-26,185,Moderate,,Delhi
+2026-03-27,144,Moderate,,Delhi
+2026-03-28,154,Moderate,,Delhi
+2026-03-29,198,Moderate,,Delhi
+2026-03-30,180,Moderate,,Delhi
+2026-03-31,171,Moderate,,Delhi
+2026-04-01,113,Moderate,,Delhi
+2026-04-02,194,Moderate,,Delhi
+2026-04-03,266,Poor,,Delhi
+2026-04-04,137,Moderate,,Delhi
+2026-04-05,134,Moderate,,Delhi
+2026-04-06,135,Moderate,,Delhi
+2026-04-07,114,Moderate,,Delhi
+2026-04-08,93,Satisfactory,,Delhi
+2026-04-09,101,Moderate,,Delhi
+2026-04-10,151,Moderate,,Delhi
+2026-04-11,123,Moderate,,Delhi
+2026-04-12,163,Moderate,,Delhi
+2026-04-13,149,Moderate,,Delhi
+2026-04-14,167,Moderate,,Delhi
+2026-04-15,204,Poor,,Delhi
+2026-04-16,226,Poor,,Delhi
+2026-04-17,263,Poor,,Delhi
+2026-04-18,152,Moderate,,Delhi
+2026-04-19,258,Poor,,Delhi
+2026-04-20,181,Moderate,,Delhi
+2026-04-21,177,Moderate,,Delhi
+2026-04-22,216,Poor,,Delhi
+2026-04-23,176,Moderate,,Delhi
+2026-04-24,226,Poor,,Delhi
+2026-04-25,243,Poor,,Delhi
+2026-04-26,222,Poor,,Delhi
+2026-04-27,197,Moderate,,Delhi
+2026-04-28,239,Poor,,Delhi
+2026-04-29,183,Moderate,,Delhi
+2026-04-30,148,Moderate,,Delhi
+2026-05-01,120,Moderate,,Delhi
+2026-05-02,144,Moderate,,Delhi
+2026-05-03,175,Moderate,,Delhi
+2026-05-04,88,Satisfactory,,Delhi
+2026-05-05,86,Satisfactory,,Delhi
+2026-05-06,121,Moderate,,Delhi
+2026-05-07,125,Moderate,,Delhi
+2026-05-08,100,Satisfactory,,Delhi
+2026-05-09,116,Moderate,,Delhi
+2026-05-10,127,Moderate,,Delhi
+2026-05-11,131,Moderate,,Delhi
+2026-05-12,170,Moderate,,Delhi
+2026-05-13,147,Moderate,,Delhi
+2026-05-14,154,Moderate,,Delhi
+2026-05-15,152,Moderate,,Delhi
+2026-05-16,176,Moderate,,Delhi
+2026-05-17,174,Moderate,,Delhi
+2026-05-18,173,Moderate,,Delhi
+2026-05-19,208,Poor,,Delhi
+2026-05-20,168,Moderate,,Delhi
+2026-05-21,209,Poor,,Delhi
+2026-05-22,183,Moderate,,Delhi
+2026-05-23,195,Moderate,,Delhi
+2026-05-24,205,Poor,,Delhi
+2026-05-25,254,Poor,,Delhi
+2026-05-26,252,Poor,,Delhi
+2026-05-27,190,Moderate,,Delhi
+2026-05-28,207,Poor,,Delhi
+2026-05-29,123,Moderate,,Delhi
+2026-05-30,85,Satisfactory,,Delhi
+2026-05-31,98,Satisfactory,,Delhi
+2026-06-01,105,Moderate,,Delhi
+2026-06-02,106,Moderate,,Delhi
+2026-06-03,143,Moderate,,Delhi
+2026-06-04,164,Moderate,,Delhi
+2026-06-05,131,Moderate,,Delhi
+2026-06-06,176,Moderate,,Delhi
+2026-06-07,144,Moderate,,Delhi
+2026-06-08,151,Moderate,,Delhi
+2026-06-09,164,Moderate,,Delhi
+2026-06-10,169,Moderate,,Delhi
+2026-06-11,167,Moderate,,Delhi
+2026-06-12,73,Satisfactory,,Delhi
+2026-06-13,96,Satisfactory,,Delhi
+2026-06-14,151,Moderate,,Delhi
+2026-06-15,151,Moderate,,Delhi
+2026-06-16,116,Moderate,,Delhi
+2026-06-17,92,Satisfactory,,Delhi
+2026-06-18,157,Moderate,,Delhi
+2026-06-19,142,Moderate,,Delhi
+2026-06-20,132,Moderate,,Delhi
+2026-06-21,127,Moderate,,Delhi
+2026-06-22,228,Poor,,Delhi
+2026-06-23,142,Moderate,,Delhi
+2026-06-24,127,Moderate,,Delhi
+2026-06-25,130,Moderate,,Delhi
+2026-06-26,127,Moderate,,Delhi
+2026-06-27,130,Moderate,,Delhi
+2026-06-28,152,Moderate,,Delhi
+2026-06-29,151,Moderate,,Delhi
+2026-06-30,177,Moderate,,Delhi
+2026-07-01,132,Moderate,,Delhi
+2026-07-02,96,Satisfactory,,Delhi
+2026-07-03,105,Moderate,,Delhi
+2026-07-04,123,Moderate,,Delhi
+2026-07-05,161,Moderate,,Delhi
+2026-07-06,94,Satisfactory,,Delhi
+2026-07-07,113,Moderate,,Delhi
+2026-07-08,59,Satisfactory,,Delhi
+2026-07-09,48,Good,,Delhi
+2026-07-10,65,Satisfactory,,Delhi
+2026-07-11,140,Moderate,,Delhi
+2026-07-12,261,Poor,,Delhi
+2026-07-13,246,Poor,,Delhi
+2026-07-14,172,Moderate,,Delhi
+2026-07-15,136,Moderate,,Delhi
+2026-07-16,176,Moderate,,Delhi
+2026-07-17,177,Moderate,,Delhi
+2026-07-18,174,Moderate,,Delhi
+2026-07-19,171,Moderate,,Delhi
+2026-07-20,127,Moderate,,Delhi
+2026-07-21,69,Satisfactory,,Delhi
+2026-07-22,64,Satisfactory,,Delhi
+2026-07-23,73,Satisfactory,,Delhi
+2026-07-24,70,Satisfactory,,Delhi
+2026-07-25,73,Satisfactory,,Delhi
+2026-07-26,80,Satisfactory,,Delhi
+2026-07-27,101,Moderate,,Delhi
+2026-07-28,66,Satisfactory,,Delhi
+2026-07-29,96,Satisfactory,,Delhi
+2026-07-30,107,Moderate,,Delhi
+2026-07-31,77,Satisfactory,,Delhi
+2026-08-01,80,Satisfactory,,Delhi
+2026-08-02,78,Satisfactory,,Delhi
+2026-08-03,76,Satisfactory,,Delhi
+2026-08-04,64,Satisfactory,,Delhi
+2026-08-05,69,Satisfactory,,Delhi
+2026-08-06,74,Satisfactory,,Delhi
+2026-08-07,63,Satisfactory,,Delhi
+2026-08-08,63,Satisfactory,,Delhi
+2026-08-09,87,Satisfactory,,Delhi
+2026-08-10,89,Satisfactory,,Delhi
+2026-08-11,78,Satisfactory,,Delhi
+2026-08-12,92,Satisfactory,,Delhi
+2026-08-13,105,Moderate,,Delhi
+2026-08-14,98,Satisfactory,,Delhi
+2026-08-16,92,Satisfactory,,Delhi
+2026-08-17,111,Moderate,,Delhi
+2026-08-18,100,Satisfactory,,Delhi
+2026-08-19,108,Moderate,,Delhi
+2026-08-20,110,Moderate,,Delhi
+2026-08-21,117,Moderate,,Delhi
+2026-08-22,81,Satisfactory,,Delhi
+2026-08-23,96,Satisfactory,,Delhi
+2026-08-24,111,Moderate,,Delhi
+2026-08-25,101,Moderate,,Delhi
+2026-08-26,94,Satisfactory,,Delhi
+2026-08-27,129,Moderate,,Delhi
+2026-08-28,128,Moderate,,Delhi
+2026-08-29,130,Moderate,,Delhi
+2026-08-30,129,Moderate,,Delhi
+2026-08-31,116,Moderate,,Delhi
+2026-09-01,113,Moderate,,Delhi
+2026-09-02,85,Satisfactory,,Delhi
+2026-09-03,74,Satisfactory,,Delhi
+2026-09-04,71,Satisfactory,,Delhi
+2026-09-05,59,Satisfactory,,Delhi
+2026-09-06,55,Satisfactory,,Delhi
+2026-09-07,85,Satisfactory,,Delhi
+2026-09-08,113,Moderate,,Delhi
+2026-09-09,128,Moderate,,Delhi
+2026-09-10,134,Moderate,,Delhi
+2026-09-11,127,Moderate,,Delhi
+2026-09-12,70,Satisfactory,,Delhi
+2026-09-13,84,Satisfactory,,Delhi
+2026-09-14,79,Satisfactory,,Delhi
+2026-09-15,98,Satisfactory,,Delhi
+2026-09-16,94,Satisfactory,,Delhi
+2026-09-17,106,Moderate,,Delhi
+2026-09-18,88,Satisfactory,,Delhi
+2026-09-19,118,Moderate,,Delhi
+2026-09-20,160,Moderate,,Delhi
+2026-09-21,169,Moderate,,Delhi
+2026-09-22,178,Moderate,,Delhi
+2026-09-23,154,Moderate,,Delhi
+2026-09-24,145,Moderate,,Delhi
+2026-09-25,78,Satisfactory,,Delhi
+2026-09-26,72,Satisfactory,,Delhi
+2026-09-27,53,Satisfactory,,Delhi
+2026-09-28,56,Satisfactory,,Delhi
+2026-09-29,71,Satisfactory,,Delhi
+2026-09-30,129,Moderate,,Delhi
+2026-10-01,166,Moderate,,Delhi
+2026-10-02,174,Moderate,,Delhi
+2026-10-03,171,Moderate,,Delhi
+2026-10-04,187,Moderate,,Delhi
+2026-10-05,184,Moderate,,Delhi
+2026-10-06,179,Moderate,,Delhi
+2026-10-07,136,Moderate,,Delhi
+2026-10-08,162,Moderate,,Delhi
+2026-10-09,176,Moderate,,Delhi
+2026-10-10,122,Moderate,,Delhi
+2026-10-11,111,Moderate,,Delhi
+2026-10-12,83,Satisfactory,,Delhi
+2026-10-13,158,Moderate,,Delhi
+2026-10-14,181,Moderate,,Delhi
+2026-10-15,149,Moderate,,Delhi
+2026-10-16,90,Satisfactory,,Delhi
+2026-10-17,159,Moderate,,Delhi
+2026-10-18,187,Moderate,,Delhi
+2026-10-19,139,Moderate,,Delhi
+2026-10-20,179,Moderate,,Delhi
+2026-10-21,245,Poor,,Delhi
+2026-10-22,223,Poor,,Delhi
+2026-10-23,230,Poor,,Delhi
+2026-10-24,191,Moderate,,Delhi
+2026-10-25,153,Moderate,,Delhi
+2026-10-26,174,Moderate,,Delhi
+2026-10-27,197,Moderate,,Delhi
+2026-10-28,229,Poor,,Delhi
+2026-10-29,222,Poor,,Delhi
+2026-10-30,60,Satisfactory,,Delhi
+2026-10-31,117,Moderate,,Delhi
+2026-11-01,261,Poor,,Delhi
+2026-11-02,324,Very Poor,,Delhi
+2026-11-03,350,Very Poor,,Delhi
+2026-11-04,377,Very Poor,,Delhi
+2026-11-05,369,Very Poor,,Delhi
+2026-11-06,382,Very Poor,,Delhi
+2026-11-07,369,Very Poor,,Delhi
+2026-11-08,376,Very Poor,,Delhi

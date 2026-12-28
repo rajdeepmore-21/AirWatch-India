@@ -1,0 +1,6 @@
+City,Original Records,Cleaned Records,Start Date,End Date,Invalid Dates Removed,Duplicate Rows Removed,SO2 Values Imputed,Missing CO,Zero CO,Negative CO,Missing NO2,Zero NO2,Negative NO2,Missing Ozone,Zero Ozone,Negative Ozone,Missing PM10,Zero PM10,Negative PM10,Missing PM2.5,Zero PM2.5,Negative PM2.5,Missing SO2,Zero SO2,Negative SO2
+Bengaluru,1042,1042,2024-01-01,2026-11-08,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Delhi,1042,1042,2024-01-01,2026-11-08,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Mumbai,1042,1042,2024-01-01,2026-11-08,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Nashik,1042,1042,2024-01-01,2026-11-08,0,0,0,0,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pune,1042,1042,2024-01-01,2026-11-08,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
